@@ -1,0 +1,4 @@
+*.py -text
+*.ipynb -text
+*.json -text
+*.md text eol=lf

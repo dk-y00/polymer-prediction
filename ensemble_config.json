@@ -1,4 +1,11 @@
 {
+  "v3_weights": {
+    "Tg": {"deep": 0.30, "fingerprint": 0.15, "descriptor": 0.55},
+    "FFV": {"deep": 0.05, "fingerprint": 0.85, "descriptor": 0.10},
+    "Tc": {"deep": 0.20, "fingerprint": 0.65, "descriptor": 0.15},
+    "Density": {"deep": 0.30, "fingerprint": 0.25, "descriptor": 0.45},
+    "Rg": {"deep": 0.05, "fingerprint": 0.20, "descriptor": 0.75}
+  },
   "fingerprint_weights": {
     "FFV": 0.9,
     "Tc": 0.7,
